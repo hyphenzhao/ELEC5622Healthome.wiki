@@ -20,8 +20,8 @@ To manage the risk of diabetes, blood glucose level needs to be tested. In addit
 Another important index is BMI which is determined by weight and height, it could be easily measured and input to the database by users themselves.
 
 # Personal Wiki
-+ [Jiayao He](https://github.com/hyphenzhao/ELEC5622Healthome/wiki/wiki-jiayaohe)
-+ [Zhichen Li]()
-+ [Wenhao Shi]()
-+ [Yichen Zhang]()
-+ [Haifeng Zhao]()
++ [Jiayao He](https://github.com/hyphenzhao/ELEC5622Healthome/wiki/Wiki-JiayaoHe)
++ [Zhichen Li](https://github.com/hyphenzhao/ELEC5622Healthome/wiki/Wiki-ZhichenLi)
++ [Wenhao Shi](https://github.com/hyphenzhao/ELEC5622Healthome/wiki/Wiki-WenhaoShi)
++ [Yichen Zhang](https://github.com/hyphenzhao/ELEC5622Healthome/wiki/Wiki-YichenZhang)
++ [Haifeng Zhao](https://github.com/hyphenzhao/ELEC5622Healthome/wiki/Wiki-HaifengZhao)
