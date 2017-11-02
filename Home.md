@@ -18,3 +18,10 @@ According to Diabetes Australia (2017), diabetes already became the fastest grow
 To manage the risk of diabetes, blood glucose level needs to be tested. In addition, Framingham Heart Study (1993) shows that obesity could cause hypertension as the increase fatty tissue will increase vascular resistance, which will result in heart pump harder to let blood through the whole body. As a consequence, blood pressure also needs to be measured as a part of diabetes risk management. 
 
 Another important index is BMI which is determined by weight and height, it could be easily measured and input to the database by users themselves.
+
+# Personal Wiki
++ [Jiayao He]()
++ [Zhichen Li]()
++ [Wenhao Shi]()
++ [Yichen Zhang]()
++ [Haifeng Zhao]()
