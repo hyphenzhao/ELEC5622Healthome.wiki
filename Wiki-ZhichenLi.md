@@ -1,6 +1,6 @@
 # Responsibility
 
-As a contributor to this project, my responsibilities include helping to build the whole testing framework, finish my own part of coding on time and join the weekly group. 
+As a contributor to this project, my responsibilities include helping to build the whole testing framework, finish my own part of coding on time and join the weekly group meeting. 
 
 # Weekly Progress
 
