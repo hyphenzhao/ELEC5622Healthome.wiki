@@ -1,6 +1,6 @@
 # Responsibility
 
-As a contributor to this project, it is important to finish my own part of coding on time. In order to execute the work at different stages, the weekly meeting is organized. The weekly catchup involves helping each other building the whole testing framework and discussing different ideas. 
+As a contributor to this project, it is important to finish my own part of coding on time. In order to execute the work at different stages, weekly group meeting is organized. The weekly catchup involves helping each other building the whole testing framework and discussing different ideas. 
 
 # Weekly Progress
 
